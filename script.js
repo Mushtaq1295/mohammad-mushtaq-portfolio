@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Close menu on window resize above mobile breakpoint
         window.addEventListener('resize', () => {
-            if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
+            if (window.innerWidth > 1024 && navMenu.classList.contains('active')) {
                 closeMobileMenu();
             }
         }, { passive: true });
